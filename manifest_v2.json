@@ -49,79 +49,79 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "file_name": "",
-      "versionCode": 23,
+      "versionCode": 24,
       "updatelogs": [
         {
-          "version": "1.1.0",
-          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+          "version": "1.2.0",
+          "content": "优化飞行转向。按住方向键匀速旋转，松手即停，轻点可微调角度。按反方向键可直接反转。"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "file_name": "",
-      "versionCode": 23,
+      "versionCode": 24,
       "updatelogs": [
         {
-          "version": "1.1.0",
-          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+          "version": "1.2.0",
+          "content": "优化飞行转向。按住方向键匀速旋转，松手即停，轻点可微调角度。按反方向键可直接反转。"
         }
       ]
     },
     "xmb10p": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "file_name": "",
-      "versionCode": 23,
+      "versionCode": 24,
       "updatelogs": [
         {
-          "version": "1.1.0",
-          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+          "version": "1.2.0",
+          "content": "优化飞行转向。按住方向键匀速旋转，松手即停，轻点可微调角度。按反方向键可直接反转。"
         }
       ]
     },
     "xmb11": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "file_name": "",
-      "versionCode": 23,
+      "versionCode": 24,
       "updatelogs": [
         {
-          "version": "1.1.0",
-          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+          "version": "1.2.0",
+          "content": "优化飞行转向。按住方向键匀速旋转，松手即停，轻点可微调角度。按反方向键可直接反转。"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "file_name": "",
-      "versionCode": 23,
+      "versionCode": 24,
       "updatelogs": [
         {
-          "version": "1.1.0",
-          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+          "version": "1.2.0",
+          "content": "优化飞行转向。按住方向键匀速旋转，松手即停，轻点可微调角度。按反方向键可直接反转。"
         }
       ]
     },
     "xmb9p": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "file_name": "",
-      "versionCode": 23,
+      "versionCode": 24,
       "updatelogs": [
         {
-          "version": "1.1.0",
-          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+          "version": "1.2.0",
+          "content": "优化飞行转向。按住方向键匀速旋转，松手即停，轻点可微调角度。按反方向键可直接反转。"
         }
       ]
     },
     "xmb9": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "file_name": "",
-      "versionCode": 23,
+      "versionCode": 24,
       "updatelogs": [
         {
-          "version": "1.1.0",
-          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+          "version": "1.2.0",
+          "content": "优化飞行转向。按住方向键匀速旋转，松手即停，轻点可微调角度。按反方向键可直接反转。"
         }
       ]
     }
