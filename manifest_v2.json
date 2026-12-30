@@ -1,0 +1,132 @@
+{
+  "item": {
+    "id": "com.dreamqiu.atlas.space",
+    "restype": "other",
+    "name": "航天模拟器",
+    "description": "倒计时结束，火箭离开发射台。第一段燃料耗尽了，你准备好分级点火了吗？在腕上，从搭起第一枚火箭开始，亲手完成一趟太空远航。\n\n从空白图纸起步，挑选发动机、燃料箱和着陆腿，安排各级分离的顺序。也可以载入现成蓝图，先飞一趟，再回来改造自己的火箭。\n\n切换到轨道地图，查看飞行轨迹，寻找前往下一颗星球的转移窗口。接近空间站后，放慢速度，调整姿态，让两个对接口缓缓靠拢。成功对接后，还能在飞船之间转移燃料。\n\n把月球车送到月面，展开太阳能板，沿着地表向前开。或者把目标设为火星，带着剩下的燃料穿过漫长航程，在红色地平线上平稳落地。\n\n【支持的固件版本】\n小米手环 9　3.1.17、3.1.32、3.1.35\n小米手环 9 Pro　3.1.175、3.1.187、3.1.190\n小米手环 10　3.1.26、3.1.28、3.1.33\n小米手环 10 Pro　3.101.028、3.101.036、3.101.043\n小米手环 11　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n购买前请核对手环型号和完整固件版本。其他版本请先在 AtlasHub 中确认兼容性。\n\n【安装与授权】\n本体需付费，每份授权绑定一只手环，换手环需另购。同一只手环可用原账号恢复授权。点击安装后由 AtlasHub 插件接管。请登录并核对手环和固件兼容性，首次使用需安装手环端管理器。\n\n如需帮助，请在 AtlasHub 的「我的」中打开「反馈与工单」。",
+    "preview": [
+      "media/01-pro-1.png",
+      "media/02-pro-2.png",
+      "media/03-pro-3.png",
+      "media/04-pro-4.png",
+      "media/05-pro-5.png",
+      "media/06-pro-6.png",
+      "media/07-pro-7.png",
+      "media/08-narrow-1.png",
+      "media/09-narrow-2.png",
+      "media/10-narrow-3.png",
+      "media/11-narrow-4.png",
+      "media/12-narrow-5.png",
+      "media/13-narrow-6.png",
+      "media/14-narrow-7.png",
+      "media/15-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=dreamqiu.space",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "",
+      "versionCode": 23,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.1.0",
+      "file_name": "",
+      "versionCode": 23,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "",
+      "versionCode": 23,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.1.0",
+      "file_name": "",
+      "versionCode": 23,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.1.0",
+      "file_name": "",
+      "versionCode": 23,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "",
+      "versionCode": 23,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.1.0",
+      "file_name": "",
+      "versionCode": 23,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增天体图鉴与火箭涂装选项，优化编号显示。启动时资源暂未就绪会自动重试，读取成功后再恢复飞行进度。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "dreamqiu.space"
+      }
+    }
+  }
+}
